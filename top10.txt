@@ -1,0 +1,3 @@
+# Top 10 de Canelo - formato: nombre;puntos
+Joseth;18050
+Joseth;16750

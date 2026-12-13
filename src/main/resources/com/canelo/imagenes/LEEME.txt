@@ -1,0 +1,41 @@
+IMÁGENES DEL JUEGO
+
+Las hojas de sprites y el tilemap son dibujos propios del proyecto, en estilo de
+8 bits. Están escritos en el paquete com.canelo.graficos como filas de letras
+(una letra es un píxel de color). Se cargan una sola vez al
+iniciar y se guardan en un HashMap (App.imagenes).
+
+Puedes reemplazar cualquier PNG por uno tuyo con el MISMO nombre, el mismo
+tamaño y el mismo orden de cuadros. Usa fondo transparente. Si un PNG falta o
+está dañado, el juego usa el dibujo interno y sigue funcionando.
+
+Archivo (ancho x alto de la imagen) ......... contenido
+tilemap.png (336 x 192) ..................... baldosas de 48 x 48 (7 columnas x 4 filas)
+    filas 0-2 (una por zona): piso A, piso B, piso adornado, techo,
+                              pared, pared con glifo, pared adornada
+    fila 3: compuerta, puerta secreta (3 zonas), mosaico de cámara
+canelo.png (144 x 168) ...................... cuadros de 48 x 56
+    fila 0: de espaldas (3)  fila 1: de frente (3)  fila 2: derrotado (1)
+    columnas: quieto, paso izquierdo, paso derecho
+canelo_retrato.png, vainilla_retrato.png (192 x 192)
+canelo_derrotado_grande.png (144 x 168)
+jaula.png (192 x 96) ........................ cerrada y abierta (96 x 96)
+murcielago.png (88 x 88) .................... cuadros de 44 x 44
+alacran.png (96 x 80) ....................... cuadros de 48 x 40
+mono.png (104 x 96) ......................... cuadros de 52 x 48 (caminar, saltar)
+camazotz.png (512 x 208) .................... cuadros de 128 x 104 (2 normales, 2 furia)
+    En los cuatro enemigos: fila 0 normal, fila 1 silueta blanca al ser herido.
+sello.png (144 x 48) ........................ 2 cuadros brillando y 1 usado
+glifo.png (80 x 40) ......................... 2 cuadros de 40 x 40
+glifo_hud.png (24 x 24)
+antorcha.png (48 x 40) ...................... 2 cuadros de 24 x 40
+semilla.png (28 x 22) ....................... 2 cuadros de 14 x 22
+polvo.png (64 x 32) ......................... explosión: 2 cuadros de 32 x 32
+roca.png, estacas.png (48 x 48)
+estela.png (48 x 60)
+pozo.png (96 x 48) .......................... 2 cuadros de 48 x 48
+columna.png (96 x 40)
+cacao.png, jade.png (32 x 36)
+vasija.png (48 x 48)
+corazon.png (36 x 36)
+corazon_hud.png (26 x 24)
